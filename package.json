@@ -1,0 +1,25 @@
+{
+  "name": "cypress-google-forms",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:chrome": "cypress run --browser chrome",
+    "cy:run:electron": "cypress run --browser electron",
+    "cy:run:headless": "cypress run --headless",
+    "cy:parallel": "cypress-parallel",
+    "test": "cypress run",
+    "lint": "eslint cypress/**/*.{js,ts}",
+    "format": "prettier --write \"cypress/**/*.{js,ts,json}\"",
+    "prepare": "npm run format"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "cypress": "^15.14.1"
+  }
+}
